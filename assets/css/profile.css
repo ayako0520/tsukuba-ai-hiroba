@@ -1,0 +1,47 @@
+/*
+  個人ページ（profile.html）専用スタイル。
+  DESIGN.md 5-7: クラス名は .pf- で始め、色・余白は tokens.css のトークンのみを使う。
+  広場側（style.css）のコンポーネントクラスに依存しない自己完結ファイル。
+*/
+.pf-hero {
+  display: grid;
+  gap: var(--sp-8);
+  align-items: center;
+}
+@media (min-width: 768px) {
+  .pf-hero { grid-template-columns: 160px 1fr; }
+}
+.pf-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--c-line);
+  background: var(--c-paper);
+}
+.pf-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.pf-title { color: var(--c-wood-deep); font-weight: 700; margin: 0 0 .6em; }
+.pf-tagline-row { display: flex; align-items: center; gap: .6em; }
+
+.pf-nav {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  padding: 0;
+  margin: var(--sp-6) 0 0;
+}
+.pf-nav a {
+  display: inline-block;
+  padding: .5em 1em;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--c-line);
+  text-decoration: none;
+  color: var(--c-ink);
+  font-size: 0.9375rem;
+}
+.pf-nav a:hover { border-color: var(--c-blue); color: var(--c-blue-deep); }
+
+.pf-section { padding-block: var(--sp-12); border-top: 1px solid var(--c-line); }
+.pf-section:first-of-type { border-top: none; }
+.pf-caption-name { text-align: center; font-size: 0.9375rem; color: var(--c-ink-soft); margin-top: var(--sp-2); }
